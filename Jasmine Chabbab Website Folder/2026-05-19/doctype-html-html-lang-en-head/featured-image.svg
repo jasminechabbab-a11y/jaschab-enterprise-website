@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+    <title id="title">Featured Gothic Garment</title>
+    <desc id="desc">A gothic fashion silhouette with lace-inspired details</desc>
+    <defs>
+        <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0" stop-color="#211016"/>
+            <stop offset="0.48" stop-color="#080708"/>
+            <stop offset="1" stop-color="#360a15"/>
+        </linearGradient>
+        <radialGradient id="glow" cx="50%" cy="28%" r="62%">
+            <stop offset="0" stop-color="#caa66a" stop-opacity="0.32"/>
+            <stop offset="1" stop-color="#caa66a" stop-opacity="0"/>
+        </radialGradient>
+    </defs>
+    <rect width="900" height="1200" fill="url(#bg)"/>
+    <rect width="900" height="1200" fill="url(#glow)"/>
+    <path d="M450 165 C392 210, 366 290, 372 380 C310 480, 258 650, 208 1040 L692 1040 C642 650, 590 480, 528 380 C534 290, 508 210, 450 165 Z" fill="#0d0a0c" stroke="#caa66a" stroke-width="6"/>
+    <path d="M382 380 C414 428, 486 428, 518 380 L564 1040 L336 1040 Z" fill="#17080d" stroke="#7f1028" stroke-width="4"/>
+    <path d="M360 520 C430 560, 470 560, 540 520" fill="none" stroke="#caa66a" stroke-width="5"/>
+    <path d="M330 650 C410 705, 490 705, 570 650" fill="none" stroke="#caa66a" stroke-opacity="0.55" stroke-width="3"/>
+    <path d="M300 790 C408 860, 492 860, 600 790" fill="none" stroke="#caa66a" stroke-opacity="0.35" stroke-width="3"/>
+    <circle cx="450" cy="305" r="48" fill="#13070b" stroke="#caa66a" stroke-width="4"/>
+    <path d="M308 240 C238 310, 212 392, 222 496 M592 240 C662 310, 688 392, 678 496" fill="none" stroke="#7f1028" stroke-width="5"/>
+    <text x="450" y="1130" text-anchor="middle" fill="#f4efe8" font-family="Georgia, serif" font-size="54" letter-spacing="6">DARK ROMANCE</text>
+</svg>

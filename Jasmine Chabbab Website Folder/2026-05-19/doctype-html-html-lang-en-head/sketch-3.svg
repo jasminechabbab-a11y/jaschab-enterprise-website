@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+    <title id="title">Dress Silhouette Sketch</title>
+    <desc id="desc">Fashion sketch of a long gothic dress silhouette</desc>
+    <rect width="900" height="900" fill="#eee6d8"/>
+    <path d="M450 90 C390 145, 365 230, 380 320 C300 450, 240 625, 190 820 H710 C660 625, 600 450, 520 320 C535 230, 510 145, 450 90 Z" fill="none" stroke="#1b1114" stroke-width="7"/>
+    <path d="M380 320 C410 365, 490 365, 520 320" fill="none" stroke="#7f1028" stroke-width="5"/>
+    <path d="M305 520 C390 590, 510 590, 595 520 M250 690 C360 760, 540 760, 650 690" fill="none" stroke="#1b1114" stroke-width="3"/>
+    <path d="M450 120 V820" fill="none" stroke="#7f1028" stroke-width="4"/>
+</svg>

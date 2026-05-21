@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+    <title id="title">Shadow Study</title>
+    <desc id="desc">Gothic shadow study placeholder artwork</desc>
+    <rect width="900" height="900" fill="#070607"/>
+    <path d="M120 780 C230 470, 330 300, 450 120 C570 300, 670 470, 780 780 Z" fill="#13070b" stroke="#caa66a" stroke-width="5"/>
+    <path d="M450 140 V790" stroke="#7f1028" stroke-width="8"/>
+    <path d="M280 590 C390 650, 510 650, 620 590" fill="none" stroke="#caa66a" stroke-opacity="0.7" stroke-width="5"/>
+    <path d="M210 760 C340 830, 560 830, 690 760" fill="none" stroke="#f4efe8" stroke-opacity="0.35" stroke-width="4"/>
+    <circle cx="450" cy="245" r="58" fill="#080708" stroke="#caa66a" stroke-width="4"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+    <title id="title">Midnight Editorial</title>
+    <desc id="desc">Editorial gothic fashion placeholder artwork</desc>
+    <rect width="900" height="1200" fill="#080708"/>
+    <path d="M0 0 H900 V1200 H0 Z" fill="#13070b"/>
+    <path d="M450 130 C350 250, 320 390, 340 520 C270 650, 220 820, 190 1110 H710 C680 820, 630 650, 560 520 C580 390, 550 250, 450 130 Z" fill="#090809" stroke="#caa66a" stroke-width="6"/>
+    <path d="M300 510 H600 M270 645 H630 M240 800 H660" stroke="#7f1028" stroke-width="7"/>
+    <circle cx="450" cy="310" r="66" fill="#16080d" stroke="#f4efe8" stroke-opacity="0.58" stroke-width="4"/>
+    <path d="M90 90 H810 V1110 H90 Z" fill="none" stroke="#caa66a" stroke-opacity="0.5" stroke-width="3"/>
+</svg>

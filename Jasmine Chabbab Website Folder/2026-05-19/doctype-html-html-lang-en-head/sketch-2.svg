@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+    <title id="title">Sleeve Sketch</title>
+    <desc id="desc">Fashion sketch of a sheer gathered sleeve</desc>
+    <rect width="900" height="900" fill="#eee6d8"/>
+    <path d="M225 210 C360 120, 525 120, 675 210 C640 350, 612 510, 585 720 C500 760, 400 760, 315 720 C288 510, 260 350, 225 210 Z" fill="none" stroke="#1b1114" stroke-width="7"/>
+    <path d="M315 720 C390 660, 510 660, 585 720" fill="none" stroke="#7f1028" stroke-width="5"/>
+    <path d="M292 300 C380 350, 520 350, 608 300 M275 430 C385 500, 515 500, 625 430 M300 570 C390 620, 510 620, 600 570" fill="none" stroke="#1b1114" stroke-width="3"/>
+    <path d="M450 150 C430 300, 430 585, 450 750" fill="none" stroke="#7f1028" stroke-width="4"/>
+</svg>

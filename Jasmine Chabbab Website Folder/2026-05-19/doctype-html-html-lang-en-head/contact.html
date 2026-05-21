@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Summer Chabbab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="site-nav">
+    <a class="logo" href="index.html" aria-label="Summer Chabbab home">
+        <img src="sumchablogo.png" alt="Summer Chabbab's S Shaped Logo">
+        <span>Summer Chabbab</span>
+    </a>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="garments.html">Garments</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section class="page-hero">
+        <p class="eyebrow">Enquiries</p>
+        <h1>Contact</h1>
+        <p class="intro">For collaborations, portfolio enquiries, or creative projects.</p>
+    </section>
+
+    <section class="section contact-layout">
+        <form class="enquiry-form" action="https://web3forms.com" method="POST">
+            <!-- 1. Remember to paste your actual Web3Forms access key code inside the value quotation marks below -->
+            <input type="hidden" name="access_key" value="09434241-89e0-42ce-8a4a-e5c38275f2d9">
+
+            <!-- 2. This allows your client to click 'Reply' directly to the user's email -->
+            <input type="hidden" name="replyto" value="%email%">
+
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="7" required></textarea>
+
+            <button type="submit" class="primary-btn">Send Enquiry</button>
+        </form>
+
+        <aside class="contact-panel social-panel">
+            <div>
+                <p class="eyebrow">Direct Email</p>
+                <h2>sumchab@gmail.com</h2>
+                <a href="mailto:sumchab@gmail.com" class="secondary-btn">Email Summer</a>
+            </div>
+
+            <div class="social-links" aria-label="Social links">
+                <a href="https://www.instagram.com/summerchabbab" target="_blank" rel="noopener">Instagram</a>
+                <a href="https://www.linkedin.com/in/summer-chabbab-519a1b157/" target="_blank" rel="noopener">LinkedIn</a>
+                <a href="https://summerchabbab.tumblr.com" target="_blank" rel="noopener">Tumblr</a>
+            </div>
+        </aside>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>© 2026 Jaschab Enterprise. All rights reserved.</p>
+</footer>
+
+<script src="protect-images.js"></script>
+</body>
+</html>

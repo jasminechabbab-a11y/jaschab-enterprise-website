@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-labelledby="title desc">
+    <title id="title">Corset Sketch</title>
+    <desc id="desc">Fashion sketch of a gothic corset concept</desc>
+    <rect width="900" height="1200" fill="#eee6d8"/>
+    <path d="M450 160 C380 230, 350 330, 365 455 C325 560, 310 735, 325 980 C400 1035, 500 1035, 575 980 C590 735, 575 560, 535 455 C550 330, 520 230, 450 160 Z" fill="none" stroke="#1b1114" stroke-width="7"/>
+    <path d="M365 455 C410 510, 490 510, 535 455" fill="none" stroke="#7f1028" stroke-width="5"/>
+    <path d="M450 180 V1010 M405 270 C390 490, 392 760, 410 1010 M495 270 C510 490, 508 760, 490 1010" fill="none" stroke="#1b1114" stroke-width="3"/>
+    <g fill="#7f1028">
+        <circle cx="450" cy="520" r="8"/>
+        <circle cx="450" cy="590" r="8"/>
+        <circle cx="450" cy="660" r="8"/>
+        <circle cx="450" cy="730" r="8"/>
+    </g>
+</svg>

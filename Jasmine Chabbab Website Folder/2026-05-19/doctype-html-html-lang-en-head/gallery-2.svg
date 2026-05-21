@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+    <title id="title">Textile Detail</title>
+    <desc id="desc">Lace textile pattern placeholder</desc>
+    <rect width="900" height="900" fill="#0a0809"/>
+    <g fill="none" stroke="#caa66a" stroke-width="4" opacity="0.7">
+        <path d="M0 450 C120 300, 230 300, 350 450 S580 600, 700 450 S840 300, 900 360"/>
+        <path d="M0 560 C120 410, 230 410, 350 560 S580 710, 700 560 S840 410, 900 470"/>
+        <path d="M0 340 C120 190, 230 190, 350 340 S580 490, 700 340 S840 190, 900 250"/>
+    </g>
+    <g fill="#7f1028" opacity="0.7">
+        <circle cx="190" cy="450" r="34"/>
+        <circle cx="450" cy="560" r="34"/>
+        <circle cx="710" cy="340" r="34"/>
+    </g>
+    <path d="M90 90 H810 V810 H90 Z" fill="none" stroke="#f4efe8" stroke-opacity="0.3" stroke-width="3"/>
+</svg>
